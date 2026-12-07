@@ -30,16 +30,19 @@ Rien n'est publié sans le « publie » de Fabien.
 |---|---|---|---|
 | 2026-11-30 (S49) | /oreillers/cervicales/ | Proposé — brouillon `_drafts/maj-oreillers-cervicales/` | Page la plus faible parmi les plus anciennes (15/11) : un seul produit en lien court amzn.to vendu par un revendeur tiers (63 avis), allégations santé non sourcées (« recommandé par les kinés », durées de vie chiffrées sans source), pas de FAQ ni de tableau comparatif, classes CSS non définies (encadrés et boutons sans style), une balise `</div>` en trop, image produit et og:image peu adaptées, title de 61 caractères. Intention de recherche commerciale forte (« meilleur oreiller cervical », « quel oreiller pour les cervicales » : nombreux comparatifs et guides francophones, questions récurrentes sur le forum Que Choisir). |
 
+Pistes pour les prochaines remises à jour :
+- /entretien/protege-matelas-alese/ : chiffres non sourcés (« 2 millions d'acariens », « 1 litre de transpiration par nuit », « doublez la durée de vie », référence ANSES à vérifier), pas de FAQ ni de tableau. Candidate pour S51.
+
 ## Nouveaux articles
 
 | Date | Sujet | Statut | Pourquoi |
 |---|---|---|---|
-| — | — | — | Aucun nouvel article proposé pour l'instant (première exécution de la tâche en semaine impaire). |
+| 2026-12-07 (S50) | Surmatelas : quand il est utile et comment le choisir — /matelas/surmatelas/ | Proposé — brouillon `_drafts/matelas-surmatelas/` | Sujet absent du site (aucune mention de « surmatelas » dans les pages publiées), nœud `surmatelas` prévu dans graph.yaml et appelé par la page mal de dos. Vraies questions d'internautes : nombreux fils du forum Que Choisir (« conseils surmatelas mémoire de forme », « conseil surmatelas sur matelas ferme », matelas trop dur), guides et réponses d'expert dédiés chez Test-Achats. Moment opportun : couchages d'appoint pendant les fêtes, mémoire de forme qui durcit dans une chambre froide. Guide sans sélection de surmatelas : amazon.fr refusé par le navigateur intégré le 07/12 (« safety restrictions »), donc aucun produit nouveau vérifié ; seuls les deux protège-matelas du registre sont repris. |
 
 ## Idées en réserve (nœuds « planned » de graph.yaml, à vérifier par recherche avant de les proposer)
 
 - Sommier : lattes, tapissier ou ressorts (/sommiers/)
-- Surmatelas (/surmatelas/)
+- ~~Surmatelas (/surmatelas/)~~ → proposé en S50 sous /matelas/surmatelas/ (URL à confirmer par Fabien)
 - Tailles et dimensions de matelas (/matelas/dimensions/)
 - Matelas enfant (/matelas/enfant/)
 - Matelas pour couple / dormir à deux (/matelas/couple/)

@@ -158,16 +158,56 @@
       "fourchette": "moins de 25 €"
     },
     {
-      "nom": "Oreiller cervical ergonomique",
-      "asin": "B0G1YQ22XW",
-      "taille": "60x40",
-      "prix": "49,99",
-      "pages": [
-        "oreillers/cervicales"
-      ],
+      "nom": "Oreiller DODO Cerviconfort",
+      "asin": "B002ECR6OK",
+      "taille": "32x52",
+      "prix": "40,68",
+      "prix_releve_le": "2026-11-30",
       "pas": 10,
       "seuil": 50,
-      "fourchette": "moins de 50 €"
+      "fourchette": "moins de 50 €",
+      "pages": [
+        "oreillers/cervicales"
+      ]
+    },
+    {
+      "nom": "Oreiller ZenPur Cervical mi-ferme",
+      "asin": "B0170MI3QI",
+      "taille": "40x60",
+      "prix": "49,97",
+      "prix_releve_le": "2026-11-30",
+      "pas": 10,
+      "seuil": 50,
+      "fourchette": "moins de 50 €",
+      "pages": [
+        "oreillers/cervicales"
+      ]
+    },
+    {
+      "nom": "Oreiller EvergreenWeb latex forme classique",
+      "asin": "B007WSP4AY",
+      "taille": "40x70",
+      "prix": "47,49",
+      "prix_releve_le": "2026-11-30",
+      "pas": 10,
+      "seuil": 50,
+      "fourchette": "moins de 50 €",
+      "pages": [
+        "oreillers/cervicales"
+      ]
+    },
+    {
+      "nom": "Oreiller TEMPUR Symphony ferme",
+      "asin": "B00W6GU7M2",
+      "taille": "taille L (63x43, 14 cm)",
+      "prix": "113,99",
+      "prix_releve_le": "2026-11-30",
+      "pas": 50,
+      "seuil": 150,
+      "fourchette": "moins de 150 €",
+      "pages": [
+        "oreillers/cervicales"
+      ]
     }
   ]
 }

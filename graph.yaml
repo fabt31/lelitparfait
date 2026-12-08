@@ -380,9 +380,9 @@ nodes:
     parent: matelas
     cluster: matelas
     intent: commercial
-    url: /surmatelas/
-    title: "Surmatelas : quand il vaut mieux qu'un nouveau matelas"
-    status: planned
+    url: /matelas/surmatelas/
+    title: "Surmatelas : utile ou pas, et comment bien le choisir"
+    status: published
     related:
       - { to: matelas-mal-de-dos,    anchor: "matelas trop dur et mal de dos" }
       - { to: quand-changer-matelas, anchor: "quand changer de matelas" }

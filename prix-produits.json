@@ -137,7 +137,8 @@
       "taille": "140x190",
       "prix": "24,99",
       "pages": [
-        "entretien/protege-matelas-alese"
+        "entretien/protege-matelas-alese",
+        "matelas/surmatelas"
       ],
       "pas": 5,
       "seuil": 25,
@@ -149,7 +150,8 @@
       "taille": "140x190",
       "prix": "22,99",
       "pages": [
-        "entretien/protege-matelas-alese"
+        "entretien/protege-matelas-alese",
+        "matelas/surmatelas"
       ],
       "pas": 5,
       "seuil": 25,

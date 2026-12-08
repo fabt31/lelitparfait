@@ -37,12 +37,12 @@ Pistes pour les prochaines remises à jour :
 
 | Date | Sujet | Statut | Pourquoi |
 |---|---|---|---|
-| 2026-12-07 (S50) | Surmatelas : quand il est utile et comment le choisir — /matelas/surmatelas/ | Proposé — brouillon `_drafts/matelas-surmatelas/` | Sujet absent du site (aucune mention de « surmatelas » dans les pages publiées), nœud `surmatelas` prévu dans graph.yaml et appelé par la page mal de dos. Vraies questions d'internautes : nombreux fils du forum Que Choisir (« conseils surmatelas mémoire de forme », « conseil surmatelas sur matelas ferme », matelas trop dur), guides et réponses d'expert dédiés chez Test-Achats. Moment opportun : couchages d'appoint pendant les fêtes, mémoire de forme qui durcit dans une chambre froide. Guide sans sélection de surmatelas : amazon.fr refusé par le navigateur intégré le 07/12 (« safety restrictions »), donc aucun produit nouveau vérifié ; seuls les deux protège-matelas du registre sont repris. |
+| 2026-12-07 (S50) | Surmatelas : quand il est utile et comment le choisir — /matelas/surmatelas/ | Publié le 08/12/2026 à /matelas/surmatelas/ (avec boutons de recherche Amazon par matière, sans sélection de produits : Amazon bloqué) | Sujet absent du site (aucune mention de « surmatelas » dans les pages publiées), nœud `surmatelas` prévu dans graph.yaml et appelé par la page mal de dos. Vraies questions d'internautes : nombreux fils du forum Que Choisir (« conseils surmatelas mémoire de forme », « conseil surmatelas sur matelas ferme », matelas trop dur), guides et réponses d'expert dédiés chez Test-Achats. Moment opportun : couchages d'appoint pendant les fêtes, mémoire de forme qui durcit dans une chambre froide. Guide sans sélection de surmatelas : amazon.fr refusé par le navigateur intégré le 07/12 (« safety restrictions »), donc aucun produit nouveau vérifié ; seuls les deux protège-matelas du registre sont repris. |
 
 ## Idées en réserve (nœuds « planned » de graph.yaml, à vérifier par recherche avant de les proposer)
 
 - Sommier : lattes, tapissier ou ressorts (/sommiers/)
-- ~~Surmatelas (/surmatelas/)~~ → proposé en S50 sous /matelas/surmatelas/ (URL à confirmer par Fabien)
+- ~~Surmatelas (/surmatelas/)~~ → publié le 08/12/2026 sous /matelas/surmatelas/ (sélection de surmatelas à ajouter quand Amazon sera lisible)
 - Tailles et dimensions de matelas (/matelas/dimensions/)
 - Matelas enfant (/matelas/enfant/)
 - Matelas pour couple / dormir à deux (/matelas/couple/)

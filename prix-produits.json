@@ -1,5 +1,5 @@
 {
-  "_lisezmoi": "Registre des produits dont le prix est affiché sur le site. Tenu à jour par la tâche quotidienne de relevé des prix. Taille de référence : celle indiquée pour chaque produit. Le chemin \".\" désigne la page d'accueil (index.html à la racine).",
+  "_lisezmoi": "Registre des produits dont une fourchette de prix est affichée sur le site (depuis le 08/12/2026, plus de prix exacts). Le site affiche « moins de <seuil> € » ; « prix » est le dernier prix relevé sur Amazon.fr (usage interne, ce fichier n'est pas publié). Règle : pas de 50 € au-dessus de 100 €, de 10 € entre 30 et 100 €, de 5 € en dessous de 30 € ; seuil = multiple du pas immédiatement supérieur au prix. La fourchette reste bonne tant que seuil − pas ≤ prix < seuil. Contrôle le lundi et le jeudi. Le chemin \".\" désigne la page d'accueil.",
   "dernier_releve": "2026-12-05",
   "produits": [
     {
@@ -11,7 +11,10 @@
         "matelas/meilleurs-matelas-2026",
         "matelas/mousse-ou-ressorts",
         "."
-      ]
+      ],
+      "pas": 50,
+      "seuil": 400,
+      "fourchette": "moins de 400 €"
     },
     {
       "nom": "T-ORMU Premium 7 Zones",
@@ -21,7 +24,10 @@
       "pages": [
         "matelas/meilleurs-matelas-2026",
         "."
-      ]
+      ],
+      "pas": 50,
+      "seuil": 350,
+      "fourchette": "moins de 350 €"
     },
     {
       "nom": "SIMPUR Magestic 30 cm",
@@ -32,7 +38,10 @@
         "matelas/meilleurs-matelas-2026",
         "matelas/mal-de-dos",
         "."
-      ]
+      ],
+      "pas": 50,
+      "seuil": 400,
+      "fourchette": "moins de 400 €"
     },
     {
       "nom": "Vesgantti 7 Zones 25 cm",
@@ -43,7 +52,10 @@
         "matelas/meilleurs-matelas-2026",
         "matelas/pas-cher",
         "."
-      ]
+      ],
+      "pas": 50,
+      "seuil": 250,
+      "fourchette": "moins de 250 €"
     },
     {
       "nom": "Novilla Hybride Graphène Eurotop 30 cm",
@@ -53,7 +65,10 @@
       "pages": [
         "matelas/meilleurs-matelas-2026",
         "."
-      ]
+      ],
+      "pas": 50,
+      "seuil": 400,
+      "fourchette": "moins de 400 €"
     },
     {
       "nom": "AM 1000 Ressorts TENCEL",
@@ -63,7 +78,10 @@
       "pages": [
         "matelas/meilleurs-matelas-2026",
         "."
-      ]
+      ],
+      "pas": 50,
+      "seuil": 550,
+      "fourchette": "moins de 550 €"
     },
     {
       "nom": "INMOKO 25 cm",
@@ -72,7 +90,10 @@
       "prix": "149,99",
       "pages": [
         "matelas/pas-cher"
-      ]
+      ],
+      "pas": 50,
+      "seuil": 150,
+      "fourchette": "moins de 150 €"
     },
     {
       "nom": "NATURALEX PerfectSleep 30 cm",
@@ -81,7 +102,10 @@
       "prix": "189,24",
       "pages": [
         "matelas/pas-cher"
-      ]
+      ],
+      "pas": 50,
+      "seuil": 200,
+      "fourchette": "moins de 200 €"
     },
     {
       "nom": "Couette Utopia Bedding 370 g/m²",
@@ -90,7 +114,10 @@
       "prix": "43,99",
       "pages": [
         "couettes/hiver-grammage"
-      ]
+      ],
+      "pas": 10,
+      "seuil": 50,
+      "fourchette": "moins de 50 €"
     },
     {
       "nom": "Couette DODO Arizona",
@@ -99,7 +126,10 @@
       "prix": "70,80",
       "pages": [
         "couettes/hiver-grammage"
-      ]
+      ],
+      "pas": 10,
+      "seuil": 80,
+      "fourchette": "moins de 80 €"
     },
     {
       "nom": "Protège-matelas Dreamzie",
@@ -108,7 +138,10 @@
       "prix": "24,99",
       "pages": [
         "entretien/protege-matelas-alese"
-      ]
+      ],
+      "pas": 5,
+      "seuil": 25,
+      "fourchette": "moins de 25 €"
     },
     {
       "nom": "Alèse Ôhm coton",
@@ -117,7 +150,10 @@
       "prix": "22,99",
       "pages": [
         "entretien/protege-matelas-alese"
-      ]
+      ],
+      "pas": 5,
+      "seuil": 25,
+      "fourchette": "moins de 25 €"
     },
     {
       "nom": "Oreiller cervical ergonomique",
@@ -126,7 +162,10 @@
       "prix": "49,99",
       "pages": [
         "oreillers/cervicales"
-      ]
+      ],
+      "pas": 10,
+      "seuil": 50,
+      "fourchette": "moins de 50 €"
     }
   ]
 }

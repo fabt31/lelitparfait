@@ -125,6 +125,20 @@ border-top:1px solid var(--gray-200)}
   .methodo-grid{grid-template-columns:1fr}
   .page-hero h1{font-size:1.6rem}
 }
+/* menu : styles manquants sur les pages d'article */
+.nav-logo{display:flex;align-items:center;gap:8px}
+.moon-icon{width:22px;height:22px;background:radial-gradient(circle at 35% 35%,var(--star),#F5D76E);border-radius:50%;flex-shrink:0}
+.nav-links{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--gray-700);text-decoration:none;font-size:0.9rem;font-weight:500}
+.nav-links a:hover{color:var(--sleep-blue)}
+/* menu : affichage mobile (les liens passent sous le logo au lieu de déborder) */
+@media(max-width:640px){
+nav.site-nav{padding:10px 0}
+nav.site-nav .container{flex-wrap:wrap;row-gap:6px}
+.nav-links{width:100%;flex-wrap:wrap;gap:0 16px;margin:0;padding:0}
+.nav-links li{margin:0;padding:0;line-height:1.6}
+.nav-links a{font-size:0.85rem;white-space:nowrap}
+}
 </style>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -138,6 +152,7 @@ border-top:1px solid var(--gray-200)}
     <ul class="nav-links">
       <li><a href="/matelas/">Matelas</a></li>
       <li><a href="/oreillers/">Oreillers</a></li>
+      <li><a href="/couettes/">Couettes</a></li>
       <li><a href="/entretien/">Entretien</a></li>
       <li><a href="/acheter-un-matelas/">Acheter</a></li>
       <li><a href="/a-propos/">À propos</a></li>

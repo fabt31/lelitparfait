@@ -134,6 +134,7 @@ def nav_html():
         '<div style="display:flex;gap:20px;font-size:0.88rem">'
         '<a href="/matelas/" style="color:var(--sleep-blue)">Matelas</a>'
         '<a href="/oreillers/" style="color:var(--sleep-blue)">Oreillers</a>'
+        '<a href="/couettes/" style="color:var(--sleep-blue)">Couettes</a>'
         '<a href="/entretien/" style="color:var(--sleep-blue)">Entretien</a>'
         '<a href="/acheter-un-matelas/" style="color:var(--sleep-blue)">Vos droits</a>'
         '</div></div></nav>'

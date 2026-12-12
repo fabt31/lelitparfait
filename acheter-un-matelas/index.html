@@ -109,6 +109,14 @@ li{margin-bottom:6px}
   .page-hero h1{font-size:1.6rem}
   .step-list li{padding-left:48px}
 }
+/* menu : affichage mobile (les liens passent sous le logo au lieu de déborder) */
+@media(max-width:640px){
+nav.site-nav{padding:10px 0}
+nav.site-nav .container{flex-wrap:wrap;row-gap:6px}
+.nav-links{width:100%;flex-wrap:wrap;gap:0 16px;margin:0;padding:0}
+.nav-links li{margin:0;padding:0;line-height:1.6}
+.nav-links a{font-size:0.85rem;white-space:nowrap}
+}
 </style>
 </head>
 <body>
@@ -119,6 +127,7 @@ li{margin-bottom:6px}
     <ul class="nav-links">
       <li><a href="/matelas/">Matelas</a></li>
       <li><a href="/oreillers/">Oreillers</a></li>
+      <li><a href="/couettes/">Couettes</a></li>
       <li><a href="/entretien/">Entretien</a></li>
       <li><a href="/acheter-un-matelas/">Acheter</a></li>
       <li><a href="/a-propos/">À propos</a></li>

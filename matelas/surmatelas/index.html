@@ -65,6 +65,20 @@ footer.site-footer a{color:var(--star);text-decoration:none}
 .page-content a { color: var(--sleep-blue,#5B7DB1); }
 .page-content a.btn-amazon { color: #fff; }
 
+/* menu : styles manquants sur les pages d'article */
+.nav-logo{display:flex;align-items:center;gap:8px}
+.moon-icon{width:22px;height:22px;background:radial-gradient(circle at 35% 35%,var(--star),#F5D76E);border-radius:50%;flex-shrink:0}
+.nav-links{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--gray-700);text-decoration:none;font-size:0.9rem;font-weight:500}
+.nav-links a:hover{color:var(--sleep-blue)}
+/* menu : affichage mobile (les liens passent sous le logo au lieu de déborder) */
+@media(max-width:640px){
+nav.site-nav{padding:10px 0}
+nav.site-nav .container{flex-wrap:wrap;row-gap:6px}
+.nav-links{width:100%;flex-wrap:wrap;gap:0 16px;margin:0;padding:0}
+.nav-links li{margin:0;padding:0;line-height:1.6}
+.nav-links a{font-size:0.85rem;white-space:nowrap}
+}
 </style>
 <title>Surmatelas : utile ou pas, et comment bien le choisir</title>
 <meta name="description" content="Matelas trop ferme, trop chaud ou canapé-lit ? Ce qu'un surmatelas peut corriger, ce qu'il ne fait pas, et comment choisir matière, épaisseur et taille.">
@@ -93,6 +107,7 @@ footer.site-footer a{color:var(--star);text-decoration:none}
     <ul class="nav-links">
       <li><a href="/matelas/">Matelas</a></li>
       <li><a href="/oreillers/">Oreillers</a></li>
+      <li><a href="/couettes/">Couettes</a></li>
       <li><a href="/entretien/">Entretien</a></li>
       <li><a href="/acheter-un-matelas/">Acheter</a></li>
       <li><a href="/a-propos/">À propos</a></li>
@@ -135,7 +150,7 @@ footer.site-footer a{color:var(--star);text-decoration:none}
 <h2>Dans quels cas un surmatelas est-il utile ?</h2>
 <ul style="padding-left:20px;margin-bottom:16px;line-height:2">
   <li><strong>Un matelas en bon état mais trop ferme à votre goût.</strong> C'est l'usage le plus courant : une couche souple (mémoire de forme, latex souple, garnissage moelleux) adoucit l'accueil. Si le matelas vient d'être acheté, vérifiez d'abord si la période d'essai ou le <a href="/acheter-un-matelas/">délai de retour d'un achat en ligne</a> vous permet encore de l'échanger.</li>
-  <li><strong>Un lit qui tient trop chaud ou trop froid.</strong> Test-Achats cite ce cas parmi ceux qu'un surmatelas peut corriger, à condition de choisir la bonne matière (voir plus bas).</li>
+  <li><strong>Un lit qui tient trop chaud ou trop froid.</strong> Test-Achats cite ce cas parmi ceux qu'un surmatelas peut corriger, à condition de choisir la bonne matière (voir plus bas). Si c'est surtout le froid qui vous gêne en hiver, regardez aussi le <a href="/couettes/hiver-grammage/">grammage de votre couette</a>, qui joue directement sur la chaleur ressentie.</li>
   <li><strong>Un couchage d'appoint.</strong> Canapé-lit, clic-clac ou lit d'amis : un surmatelas améliore à peu de frais un couchage qui ne sert que quelques nuits par an, pendant les fêtes par exemple.</li>
   <li><strong>Deux matelas d'une personne réunis.</strong> Un surmatelas aux dimensions du grand lit (180×200 sur deux 90×200, par exemple) atténue la jonction entre les deux matelas.</li>
   <li><strong>Limiter l'usure de surface d'un matelas récent.</strong> Les fabricants le mettent en avant. Test-Achats précise en revanche qu'un surmatelas ne prolonge pas la vie d'un matelas déjà usé.</li>

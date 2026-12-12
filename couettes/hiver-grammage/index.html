@@ -74,6 +74,20 @@ footer.site-footer a{color:var(--star);text-decoration:none}
 .affiliate-notice { font-size: 0.78rem; color: var(--gray-500,#8A8278); text-align: center; margin: 0 0 24px; }
 @media(max-width:600px){.products-grid{grid-template-columns:1fr}}
 
+/* menu : styles manquants sur les pages d'article */
+.nav-logo{display:flex;align-items:center;gap:8px}
+.moon-icon{width:22px;height:22px;background:radial-gradient(circle at 35% 35%,var(--star),#F5D76E);border-radius:50%;flex-shrink:0}
+.nav-links{display:flex;gap:24px;list-style:none;margin:0;padding:0}
+.nav-links a{color:var(--gray-700);text-decoration:none;font-size:0.9rem;font-weight:500}
+.nav-links a:hover{color:var(--sleep-blue)}
+/* menu : affichage mobile (les liens passent sous le logo au lieu de déborder) */
+@media(max-width:640px){
+nav.site-nav{padding:10px 0}
+nav.site-nav .container{flex-wrap:wrap;row-gap:6px}
+.nav-links{width:100%;flex-wrap:wrap;gap:0 16px;margin:0;padding:0}
+.nav-links li{margin:0;padding:0;line-height:1.6}
+.nav-links a{font-size:0.85rem;white-space:nowrap}
+}
 </style>
 <title>Couette d&#x27;hiver : quel grammage choisir — LeLitParfait.fr</title>
 <meta name="description" content="Quel grammage pour une couette d'hiver ? Guide 2026 : 300, 350 ou 400 GSM, duvet vs synthétique, nos recommandations selon la température de votre chambre.">
@@ -96,6 +110,7 @@ footer.site-footer a{color:var(--star);text-decoration:none}
     <ul class="nav-links">
       <li><a href="/matelas/">Matelas</a></li>
       <li><a href="/oreillers/">Oreillers</a></li>
+      <li><a href="/couettes/">Couettes</a></li>
       <li><a href="/entretien/">Entretien</a></li>
       <li><a href="/acheter-un-matelas/">Acheter</a></li>
       <li><a href="/a-propos/">À propos</a></li>

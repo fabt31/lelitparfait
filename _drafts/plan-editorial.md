@@ -6,6 +6,8 @@ Rien n'est publié sans le « publie » de Fabien.
 
 ## Pages publiées (d'après sitemap.xml au 30/11/2026)
 
+(Depuis : /matelas/surmatelas/ publié le 08/12/2026 ; lastmod au 08/12 pour les pages passées aux fourchettes de prix.)
+
 | URL | Rubrique | Dernière mise à jour (lastmod) |
 |---|---|---|
 | / | Accueil | 2026-11-27 |
@@ -28,10 +30,12 @@ Rien n'est publié sans le « publie » de Fabien.
 
 | Date | Page | Statut | Pourquoi |
 |---|---|---|---|
+| 2026-12-14 (S51) | /entretien/protege-matelas-alese/ | Brouillon dans _drafts/maj-protege-matelas-alese/ (en attente du « publie » de Fabien). Fourchettes du registre conservées (dernier relevé du 05/12) : amazon.fr refusé par le navigateur intégré le 14/12, fiches produits non revérifiées. | Candidate désignée au S49 et page la plus faible des rubriques : chiffres non sourcés (« 2 millions d'acariens », « 1 litre de transpiration par nuit », « doublez la durée de vie »), référence ANSES non vérifiable (la recommandation 60 °C vient de santé.fr/HCSP et de Test-Achats), erreur sur les tailles (« queen = 160×200 »), liens courts amzn.to, allégations « anti-acariens » contredites par les revues Cochrane, ni FAQ, ni tableau, ni ItemList/FAQPage, métadonnées Open Graph/Twitter incomplètes. Vraies questions d'internautes : fils du forum Que Choisir (« Alèse / protège-matelas : vrais avantages et inconvénients », « Bien choisir son protège-matelas »), page explicative d'IKEA sur la différence alèse / protège-matelas, nombreux comparatifs. Ajouts : définitions sourcées, tableau des formes, garantie (Epeda, IKEA), acariens (santé.fr, CHUV, Cochrane), OEKO-TEX, bonnet, entretien de la membrane, remplacement, FAQ de 7 questions. |
 | 2026-11-30 (S49) | /oreillers/cervicales/ | Publié le 08/12/2026 (précision sur le test Test-Achats, nuance INSV / Que Choisir, photos des fiches revues ; fourchettes du 30/11 non revérifiées, Amazon bloqué) | Page la plus faible parmi les plus anciennes (15/11) : un seul produit en lien court amzn.to vendu par un revendeur tiers (63 avis), allégations santé non sourcées (« recommandé par les kinés », durées de vie chiffrées sans source), pas de FAQ ni de tableau comparatif, classes CSS non définies (encadrés et boutons sans style), une balise `</div>` en trop, image produit et og:image peu adaptées, title de 61 caractères. Intention de recherche commerciale forte (« meilleur oreiller cervical », « quel oreiller pour les cervicales » : nombreux comparatifs et guides francophones, questions récurrentes sur le forum Que Choisir). |
 
 Pistes pour les prochaines remises à jour :
-- /entretien/protege-matelas-alese/ : chiffres non sourcés (« 2 millions d'acariens », « 1 litre de transpiration par nuit », « doublez la durée de vie », référence ANSES à vérifier), pas de FAQ ni de tableau. Candidate pour S51.
+- ~~/entretien/protege-matelas-alese/~~ → brouillon S51 (14/12/2026).
+- /entretien/nettoyer-un-matelas/ (lastmod 15/11, la plus ancienne des pages d'article) : chiffres non sourcés (« 25 litres de transpiration par an », « plusieurs millions d'acariens », « 70 à 80 % des acariens »), effet des UV et huiles essentielles présentés sans source, liens Amazon à vérifier. Candidate pour S53.
 
 ## Nouveaux articles
 

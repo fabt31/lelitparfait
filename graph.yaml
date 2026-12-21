@@ -254,7 +254,7 @@ nodes:
     intent: info
     url: /matelas/dimensions/
     title: "Dimensions de matelas : 90x190, 140x190, 160x200, 180x200"
-    status: planned
+    status: published
     related:
       - { to: matelas-couple, anchor: "matelas pour couple" }
       - { to: matelas-enfant, anchor: "matelas enfant" }

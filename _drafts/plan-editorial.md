@@ -4,25 +4,24 @@ Fichier de travail (dossier `_drafts`, non publié par GitHub Pages). Tenu à jo
 Règle : semaine ISO paire = nouvel article ; semaine ISO impaire = remise à jour approfondie d'une page existante.
 Rien n'est publié sans le « publie » de Fabien.
 
-## Pages publiées (d'après sitemap.xml au 30/11/2026)
-
-(Depuis : /matelas/surmatelas/ publié le 08/12/2026 ; lastmod au 08/12 pour les pages passées aux fourchettes de prix.)
+## Pages publiées (d'après sitemap.xml au 21/12/2026)
 
 | URL | Rubrique | Dernière mise à jour (lastmod) |
 |---|---|---|
-| / | Accueil | 2026-11-27 |
-| /matelas/ | Matelas (hub) | 2026-11-15 |
-| /matelas/meilleurs-matelas-2026/ | Matelas | 2026-11-27 |
-| /matelas/mousse-ou-ressorts/ | Matelas | 2026-11-24 |
-| /matelas/mal-de-dos/ | Matelas | 2026-11-24 |
-| /matelas/pas-cher/ | Matelas | 2026-11-24 |
+| / | Accueil | 2026-12-08 |
+| /matelas/ | Matelas (hub) | 2026-12-08 |
+| /matelas/meilleurs-matelas-2026/ | Matelas | 2026-12-08 |
+| /matelas/mousse-ou-ressorts/ | Matelas | 2026-12-08 |
+| /matelas/mal-de-dos/ | Matelas | 2026-12-08 |
+| /matelas/pas-cher/ | Matelas | 2026-12-08 |
+| /matelas/surmatelas/ | Matelas | 2026-12-08 |
 | /acheter-un-matelas/ | Acheter (hub) | 2026-11-15 |
 | /oreillers/ | Oreillers (hub) | 2026-11-15 |
-| /oreillers/cervicales/ | Oreillers | 2026-11-15 |
+| /oreillers/cervicales/ | Oreillers | 2026-12-08 |
 | /couettes/ | Couettes (hub) | 2026-11-15 |
-| /couettes/hiver-grammage/ | Couettes | 2026-11-24 |
+| /couettes/hiver-grammage/ | Couettes | 2026-12-08 |
 | /entretien/ | Entretien (hub) | 2026-11-15 |
-| /entretien/protege-matelas-alese/ | Entretien | 2026-11-30 |
+| /entretien/protege-matelas-alese/ | Entretien | 2026-12-14 |
 | /entretien/nettoyer-un-matelas/ | Entretien | 2026-11-15 |
 | /a-propos/ | À propos | 2026-09-11 |
 
@@ -36,18 +35,21 @@ Rien n'est publié sans le « publie » de Fabien.
 Pistes pour les prochaines remises à jour :
 - ~~/entretien/protege-matelas-alese/~~ → publié le 14/12/2026 (S51). Correctif du 14/12 après-midi, d'après la fiche Amazon du Dreamzie (B073P3PFQ7) relevée par Fabien : tissu 80 % coton / 20 % polyester (et non microfibre), OEKO-TEX Standard 100 annoncé, hauteur de bonnet non précisée (le « 35 cm » n'avait pas de source) ; corrigé sur protège-matelas, surmatelas et la mention OEKO-TEX de nettoyer-un-matelas (qui était juste sur le fond). La fiche Ôhm (B0DY873BTG) n'a pas été revérifiée.
 - /entretien/nettoyer-un-matelas/ (lastmod 15/11, la plus ancienne des pages d'article) : chiffres non sourcés (« 25 litres de transpiration par an », « plusieurs millions d'acariens », « 70 à 80 % des acariens »), effet des UV et huiles essentielles présentés sans source, liens Amazon à vérifier. Candidate pour S53.
+- /matelas/ (hub, contenu du 15/11) : affirmations non sourcées repérées le 21/12 en préparant S52 (« 26 ans de notre vie » passés à dormir, durées de vie par matière, fermeté « 5 à 7 sur 10 » selon le poids, « les hybrides dominent le haut de gamme depuis 2020 », tableau des budgets). À reprendre lors d'une prochaine remise à jour.
+- Image `assets/img/matelas-entretien-slaap.webp` : vérifiée le 21/12, elle montre un couple en train de cuisiner, sans literie. Elle n'est utilisée que sur la page Crédits photos ; ne pas l'employer pour illustrer un article de literie.
 
 ## Nouveaux articles
 
 | Date | Sujet | Statut | Pourquoi |
 |---|---|---|---|
+| 2026-12-21 (S52) | Dimensions de matelas : quelle taille choisir ? — /matelas/dimensions/ | Brouillon proposé le 21/12/2026 (`_drafts/matelas-dimensions/`), en attente du « publie » de Fabien | Sujet absent du site (seuls des renvois ponctuels aux tailles : bonnet du protège-matelas, tailles de couette sur /couettes/), nœud `dimensions-matelas` prévu dans graph.yaml. Vraies questions d'internautes : nombreux guides francophones dédiés (Conforama, Presse-citron, Futura, Matelas Experience, « 140x190 ou 160x200 ») et questions récurrentes (« quelle taille pour deux adultes ? », « faut-il plus de 190 cm ? », « changer de format oblige-t-il à tout racheter ? »). Sujet stable, utile toute l'année et qui ne dépend pas d'Amazon (bloqué les 07/12 et 14/12) : aucun nouveau produit, seuls les deux protège-matelas du registre sont repris avec leur fourchette du 05/12, plus des boutons de recherche Amazon par taille. Sources : INSV (carnet n°2, 2026), UFC-Que Choisir (guide matelas, tolérances, guide matelas bébé), Test-Achats, santé.fr, IKEA, La Maison Saint-Gobain. |
 | 2026-12-07 (S50) | Surmatelas : quand il est utile et comment le choisir — /matelas/surmatelas/ | Publié le 08/12/2026 à /matelas/surmatelas/ (avec boutons de recherche Amazon par matière, sans sélection de produits : Amazon bloqué) | Sujet absent du site (aucune mention de « surmatelas » dans les pages publiées), nœud `surmatelas` prévu dans graph.yaml et appelé par la page mal de dos. Vraies questions d'internautes : nombreux fils du forum Que Choisir (« conseils surmatelas mémoire de forme », « conseil surmatelas sur matelas ferme », matelas trop dur), guides et réponses d'expert dédiés chez Test-Achats. Moment opportun : couchages d'appoint pendant les fêtes, mémoire de forme qui durcit dans une chambre froide. Guide sans sélection de surmatelas : amazon.fr refusé par le navigateur intégré le 07/12 (« safety restrictions »), donc aucun produit nouveau vérifié ; seuls les deux protège-matelas du registre sont repris. |
 
 ## Idées en réserve (nœuds « planned » de graph.yaml, à vérifier par recherche avant de les proposer)
 
 - Sommier : lattes, tapissier ou ressorts (/sommiers/)
 - ~~Surmatelas (/surmatelas/)~~ → publié le 08/12/2026 sous /matelas/surmatelas/ (sélection de surmatelas à ajouter quand Amazon sera lisible)
-- Tailles et dimensions de matelas (/matelas/dimensions/)
+- ~~Tailles et dimensions de matelas (/matelas/dimensions/)~~ → brouillon proposé le 21/12/2026 (S52)
 - Matelas enfant (/matelas/enfant/)
 - Matelas pour couple / dormir à deux (/matelas/couple/)
 - Couette 4 saisons (/couettes/4-saisons/)

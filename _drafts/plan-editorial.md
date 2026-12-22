@@ -17,7 +17,7 @@ Rien n'est publié sans le « publie » de Fabien.
 | /matelas/surmatelas/ | Matelas | 2026-12-08 |
 | /acheter-un-matelas/ | Acheter (hub) | 2026-11-15 |
 | /oreillers/ | Oreillers (hub) | 2026-11-15 |
-| /oreillers/cervicales/ | Oreillers | 2026-12-08 |
+| /oreillers/cervicales/ | Oreillers | 2026-12-22 |
 | /couettes/ | Couettes (hub) | 2026-11-15 |
 | /couettes/hiver-grammage/ | Couettes | 2026-12-08 |
 | /entretien/ | Entretien (hub) | 2026-11-15 |
@@ -29,6 +29,7 @@ Rien n'est publié sans le « publie » de Fabien.
 
 | Date | Page | Statut | Pourquoi |
 |---|---|---|---|
+| 2026-12-22 (S52) | /oreillers/cervicales/ | Publié le 22/12/2026 (« ok » de Fabien) : section « Quel oreiller conseillent les kinés ? », nouveau titre et nouvelle description. Fourchettes non revérifiées | Requête « oreiller conseillé par les kinés » : 168 impressions, 0 clic, position 29,1 sur 3 mois. Bilan à faire fin janvier 2027 |
 | 2026-12-14 (S51) | /entretien/protege-matelas-alese/ | Publié le 14/12/2026 sans correction (« publie » de Fabien). Fourchettes du registre conservées avec la date du dernier relevé (05/12) : amazon.fr refusé par le navigateur intégré le 14/12, prix et fiches produits non revérifiés. Aucun nouveau produit au registre. | Candidate désignée au S49 et page la plus faible des rubriques : chiffres non sourcés (« 2 millions d'acariens », « 1 litre de transpiration par nuit », « doublez la durée de vie »), référence ANSES non vérifiable (la recommandation 60 °C vient de santé.fr/HCSP et de Test-Achats), erreur sur les tailles (« queen = 160×200 »), liens courts amzn.to, allégations « anti-acariens » contredites par les revues Cochrane, ni FAQ, ni tableau, ni ItemList/FAQPage, métadonnées Open Graph/Twitter incomplètes. Vraies questions d'internautes : fils du forum Que Choisir (« Alèse / protège-matelas : vrais avantages et inconvénients », « Bien choisir son protège-matelas »), page explicative d'IKEA sur la différence alèse / protège-matelas, nombreux comparatifs. Ajouts : définitions sourcées, tableau des formes, garantie (Epeda, IKEA), acariens (santé.fr, CHUV, Cochrane), OEKO-TEX, bonnet, entretien de la membrane, remplacement, FAQ de 7 questions. |
 | 2026-11-30 (S49) | /oreillers/cervicales/ | Publié le 08/12/2026 (précision sur le test Test-Achats, nuance INSV / Que Choisir, photos des fiches revues ; fourchettes du 30/11 non revérifiées, Amazon bloqué) | Page la plus faible parmi les plus anciennes (15/11) : un seul produit en lien court amzn.to vendu par un revendeur tiers (63 avis), allégations santé non sourcées (« recommandé par les kinés », durées de vie chiffrées sans source), pas de FAQ ni de tableau comparatif, classes CSS non définies (encadrés et boutons sans style), une balise `</div>` en trop, image produit et og:image peu adaptées, title de 61 caractères. Intention de recherche commerciale forte (« meilleur oreiller cervical », « quel oreiller pour les cervicales » : nombreux comparatifs et guides francophones, questions récurrentes sur le forum Que Choisir). |
 
